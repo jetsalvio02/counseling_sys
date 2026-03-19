@@ -1,0 +1,15 @@
+<?php
+session_start(); // Start the session
+
+// Redirect to login if the user is not logged in
+if (!isset($_SESSION['username'])) {
+    header("Location: /path/to/login.php"); // Update this path to the correct login file location
+    exit();
+}
+
+// Retrieve the full name from the session
+$full_name = htmlspecialchars($_SESSION['full_name']);
+?>
+
+
+

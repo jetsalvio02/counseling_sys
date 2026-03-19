@@ -1,0 +1,12 @@
+<script src="<?php echo BASE_URL; ?>/assets/plugins/jquery/jquery.min.js"></script>
+<script src="<?php echo BASE_URL; ?>/assets/plugins/jquery-ui/jquery-ui.min.js"></script>
+<script src="<?php echo BASE_URL; ?>/assets/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="<?php echo BASE_URL; ?>/assets/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js"></script>
+<script src="<?php echo BASE_URL; ?>/assets/plugins/select2/js/select2.full.min.js"></script>
+<script src="<?php echo BASE_URL; ?>/assets/plugins/bootstrap4-duallistbox/jquery.bootstrap-duallistbox.min.js"></script>
+<script src="<?php echo BASE_URL; ?>/assets/plugins/bs-stepper/js/bs-stepper.min.js"></script>
+<script src="<?php echo BASE_URL; ?>/assets/dist/js/adminlte.min.js"></script>
+<!-- <script src="/assets/dist/js/demo.js"></script> -->
+<script src="<?php echo BASE_URL; ?>/assets/plugins/toastr/toastr.min.js"></script>
+<script src="<?php echo BASE_URL; ?>/assets/dist/js/menu.links.js"></script>
+<script src="/assets/dist/js/pages/cdn.js"></script>

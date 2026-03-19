@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@font-face {
+    font-family: "Old English Text MT";
+    src: url("../../fonts/old-english/Canterbury.ttf") format("truetype");
+}
+
+@page {
+    size: 8.5in 13in;
+    margin: 0.5in;
+}
+
+.referral-form {
+    font-family: "Poppins", sans-serif;
+    color: #000;
+    background: #fff;
+    padding: 0.5in;
+    max-width: 8.5in;
+    margin: 0 auto;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+
+.referral-form .header {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.logo-header {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    column-gap: 30px;
+    text-align: center;
+}
+
+.logo-header img {
+    width: 80px;
+    height: auto;
+}
+
+.logo-header h2 {
+    font-family: "Old English Text MT", sans-serif;
+    text-transform: capitalize;
+    margin: 0;
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.header h3 {
+    margin: 4px 10px;
+    font-weight: normal;
+    font-size: 15px;
+}
+
+/* Title below all */
+.header .title {
+    margin-top: 8px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* .referral-form .section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 10px;
+} */
+
+/* .referral-form .section p {
+    margin: 3px 0;
+} */
+
+.referral-form label {
+    display: inline-block;
+    font-weight: 500 !important;
+    min-width: 200px;
+}
+
+.referral-form .underline {
+    display: inline-block;
+    border-bottom: 1px solid #000;
+    min-width: 180px;
+    padding: 0 4px;
+    white-space: nowrap;
+}
+
+.referral-form .textarea {
+    text-decoration: underline;
+    color: #393636;
+    text-align: start;
+}
+
+.referral-form .checkbox-list {
+    margin-left: 40px;
+}
+
+.referral-form hr {
+    border: 1px solid #000;
+    margin: 25px 0;
+}
+
+.referral-form .footer {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.referral-form .signature {
+    margin-top: 30px;
+}
+
+
+@media print {
+    .referral-form {
+        padding: 8.5in 13in;
+        margin: 0.5in;
+    }
+
+    .logo-header {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        gap: 30px;
+        text-align: center;
+
+    }
+}
+
+
+/* === RESPONSIVE DESIGN === */
+@media screen and (max-width: 1024px) {
+    /* .referral-form {
+        padding: 40px;
+        font-size: 16px;
+    }
+
+    .referral-form label {
+        min-width: 160px;
+    } */
+}
+
+@media screen and (max-width: 768px) {
+    /* .referral-form {
+        padding: 20px;
+        font-size: 15px;
+    }
+
+    .referral-form .header img {
+        width: 70px;
+    }
+
+    .referral-form .header h2 {
+        font-size: 18px;
+    }
+
+    .referral-form label {
+        display: block;
+        margin-bottom: 3px;
+        min-width: 0;
+    }
+
+    .referral-form .underline {
+        display: block;
+        width: 100%;
+        margin-top: 2px;
+    }
+
+    .referral-form .checkbox-list {
+        margin-left: 20px;
+    } */
+}
+
+@media screen and (max-width: 480px) {
+    /* .referral-form {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .referral-form .header img {
+        width: 60px;
+    }
+
+    .referral-form .textarea {
+        height: 70px;
+    }
+
+    .referral-form .underline {
+        border-bottom: 1px dashed #000;
+    } */
+}
+
+/* === PRINT === */
+@media print {
+    /* body * {
+        visibility: hidden;
+    }
+
+    .referral-form,
+    .referral-form * {
+        visibility: visible;
+    }
+
+    .print-btn {
+        display: none !important;
+    }
+
+    .referral-form {
+        width: 8.5in;
+        height: 13in;
+        padding: 1in;
+    } */
+}

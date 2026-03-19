@@ -1,0 +1,70 @@
+/* Custom Login Styles */
+.login-box {
+  margin: 0 auto;
+}
+
+.login-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.login-header {
+  background: #fff;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.brand-logo {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #667eea;
+}
+
+.login-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.form-control {
+  border-radius: 5px;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.btn-primary {
+  background: #667eea;
+  border-color: #667eea;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #5568d3;
+  border-color: #5568d3;
+}
+
+.login-footer a {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.login-footer a:hover {
+  color: #5568d3;
+  text-decoration: none;
+}
+
+/* Smooth animations */
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}

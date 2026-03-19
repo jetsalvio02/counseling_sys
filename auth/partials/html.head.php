@@ -1,0 +1,18 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/fontawesome-free/css/all.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/css/pages/stylesheet.css">
+<link rel="icon" href="<?php echo BASE_URL; ?>/assets/dist/img/logo.svg">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/dist/css/adminlte.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/overlayScrollbars/css/OverlayScrollbars.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/daterangepicker/daterangepicker.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/summernote/summernote-bs4.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/bootstrap-colorpicker/css/bootstrap-colorpicker.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/select2/css/select2.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/select2-bootstrap4-theme/select2-bootstrap4.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/bootstrap4-duallistbox/bootstrap-duallistbox.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/bs-stepper/css/bs-stepper.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/dropzone/min/dropzone.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/daterangepicker/daterangepicker.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/icheck-bootstrap/icheck-bootstrap.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/plugins/toastr/toastr.min.css">
